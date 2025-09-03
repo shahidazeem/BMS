@@ -1,0 +1,33 @@
+{
+  "name": "bakery-ecommerce-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Bakery E-Commerce Platform",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js",
+    "seed": "node utils/seed.js",
+    "stop": "node scripts/kill-port.js 5000",
+    "restart": "npm run stop && npm start",
+    "clean": "npm run stop && timeout /t 2 && npm start"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^7.0.3",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.0",
+    "express-validator": "^6.15.0",
+    "multer": "^1.4.5-lts.1",
+    "helmet": "^6.1.5",
+    "express-rate-limit": "^6.7.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.3",
+    "cookie-parser": "^1.4.6"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  },
+  "keywords": ["bakery", "ecommerce", "nodejs", "express", "mongodb"],
+  "author": "Bakery Team",
+  "license": "MIT"
+} 
